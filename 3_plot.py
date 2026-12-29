@@ -15,7 +15,7 @@ plt.xlabel("Sex")
 plt.ylabel("Mean survival")
 plt.title("Mean survival by sex in third class")
 
-# Show the bar plot.
-plt.show()
+# Save the bar plot as a PNG in the project folder.
+plt.savefig("survival_by_sex.png")
 
 # Maya asked me to write these files an I did a good job
