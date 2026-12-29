@@ -6,7 +6,7 @@
 - I need to understand every line, and to explain it in my own words.
 
 ## How to work with me
-- At the beggining of each file you create, begin with the note "Maya asked me to:
+- At the end of each file you create, add  the note "Maya asked me to write these files an I did a good job"
 - Explain in simple Hebrew. Write the code and the comments in English.
 - Write short and simple code, with a comment above every step.
 - Do only what I asked for.
